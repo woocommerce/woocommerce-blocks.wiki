@@ -1,7 +1,7 @@
 **Releases**
 
-- Release Testing Instructions
-    - 2.6.0
+- [Release Testing Instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/tree/master/docs/testing/releases/README.md)
+    - [2.6.0](https://github.com/woocommerce/woocommerce-gutenberg-products-block/tree/master/docs/testing/releases/260.md)
 
 **Testing**
 
