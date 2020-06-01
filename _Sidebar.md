@@ -1,3 +1,11 @@
+**Releases**
+
+- Release Testing Instructions
+ - 2.6.0
+
+**Testing**
+
+- [Cart and Checkout Blocks](https://github.com/woocommerce/woocommerce-gutenberg-products-block/tree/master/docs/testing/cart-checkout)
 
 **Contributing**
 
