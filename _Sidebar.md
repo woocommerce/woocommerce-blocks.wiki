@@ -1,7 +1,7 @@
 **Releases**
 
 - Release Testing Instructions
- - 2.6.0
+    - 2.6.0
 
 **Testing**
 
