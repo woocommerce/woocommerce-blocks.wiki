@@ -1,6 +1,4 @@
-**Releases**
-
-- [Release Testing Instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/tree/master/docs/testing/releases/README.md)
+**[Releases](https://github.com/woocommerce/woocommerce-gutenberg-products-block/tree/master/docs/releases)**
 
 **Testing**
 
