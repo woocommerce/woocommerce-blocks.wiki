@@ -13,8 +13,6 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Shopper   | Cart      | Can proceed to checkout                           |
 | Shopper   | Checkout  | Can view checkout block                           |
 | Shopper   | Checkout  | Can see warnings when form is incomplete          |
-| Shopper   | Checkout  | Can update product quantity                       |
-| Shopper   | Checkout  | Can remove product                                |
 | Shopper   | Checkout  | Can apply coupon                                  |
 | Shopper   | Checkout  | Can adjust shipping address                       |
 | Shopper   | Checkout  | Can have different shipping and billing addresses |
