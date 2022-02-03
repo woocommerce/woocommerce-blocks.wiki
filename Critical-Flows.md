@@ -11,6 +11,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Shopper   | Cart      | Can adjust shipping address                       |
 | Shopper   | Cart      | Can use express checkout                          |
 | Shopper   | Checkout  | Can view checkout block                           |
+| Shopper   | Checkout  | Can see warnings when form is incomplete          |
 | Shopper   | Checkout  | Can update product quantity                       |
 | Shopper   | Checkout  | Can remove product                                |
 | Shopper   | Checkout  | Can apply coupon                                  |
@@ -18,7 +19,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Shopper   | Checkout  | Can have different shipping and billing addresses |
 | Shopper   | Checkout  | Can use express checkout                          |
 | Shopper   | Checkout  | Can create an account                             |
-| Shopper   | Checkout  | Can login to existing account                     |
+| Shopper   | Checkout  | Can log in to existing account                    |
 | Shopper   | Checkout  | Can place an order as guest                       |
 | Shopper   | Checkout  | Can choose shipping option                        |
 | Shopper   | Checkout  | Can choose payment option                         |
