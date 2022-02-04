@@ -22,9 +22,16 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Shopper   | Checkout  | Can choose shipping option                        |
 | Shopper   | Checkout  | Can choose payment option                         |
 | Shopper   | Checkout  | Can add an order note                             |
-| Merchant  | Checkout  | Can adjust shipping options                       |
-| Merchant  | Checkout  | Can adjust payment options                        |
-| Merchant  | Checkout  | Can allow guest checkout                          |
-| Merchant  | Checkout  | Can allow account creation                        |
 | Shopper   | Checkout  | Can place an order (as guest or logged in user)   |
 | Shopper   | Checkout  | Can see order confirmation page                   |
+| Merchant  | Cart      | Can add inner blocks                              |
+| Merchant  | Cart      | Can edit "Filled Cart" and "Empty Cart"           |
+| Merchant  | Cart      | Can enable shipping calculator                    |
+| Merchant  | Checkout  | Can adjust address field options                  |
+| Merchant  | Checkout  | Can adjust shipping options                       |
+| Merchant  | Checkout  | Can adjust payment options                        |
+| Merchant  | Checkout  | Can adjust T&S and Privacy Policy options         |
+| Merchant  | Checkout  | Can show a "Return to Cart" link                  |
+| Merchant  | Checkout  | Can allow guest checkout                          |
+| Merchant  | Checkout  | Can allow account creation                        |
+| Merchant  | Checkout  | Can add inner blocks                              |
