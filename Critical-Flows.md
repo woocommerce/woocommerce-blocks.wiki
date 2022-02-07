@@ -14,6 +14,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | User Type | Flow Area | Flow Name                                    | Stakeholder |
 | --------- | --------- | -------------------------------------------- | ----------- |
 | Shopper   | Mini Cart | Can view mini cart block                     | Kirigami    |
+| Shopper   | Mini Cart | Can view translated mini cart block          | Kirigami    |
 | Shopper   | Mini Cart | Can see empty mini cart block                | Kirigami    |
 | Shopper   | Mini Cart | Cannot view mini cart block on cart page     | Kirigami    |
 | Shopper   | Mini Cart | Cannot view mini cart block on checkout page | Kirigami    |
@@ -33,15 +34,16 @@ These flows will continually evolve as the platform evolves with flows updated, 
 
 ## Shopper in Cart 🛒
 
-| User Type | Flow Area | Flow Name                   | Stakeholder |
-| --------- | --------- | --------------------------- | ----------- |
-| Shopper   | Cart      | Can view cart block         | Rubik       |
-| Shopper   | Cart      | Can update product quantity | Rubik       |
-| Shopper   | Cart      | Can remove product          | Rubik       |
-| Shopper   | Cart      | Can apply coupon            | Rubik       |
-| Shopper   | Cart      | Can adjust shipping address | Rubik       |
-| Shopper   | Cart      | Can use express checkout    | Rubik       |
-| Shopper   | Cart      | Can proceed to checkout     | Rubik       |
+| User Type | Flow Area | Flow Name                      | Stakeholder |
+| --------- | --------- | ------------------------------ | ----------- |
+| Shopper   | Cart      | Can view cart block            | Rubik       |
+| Shopper   | Cart      | Can view translated cart block | Rubik       |
+| Shopper   | Cart      | Can update product quantity    | Rubik       |
+| Shopper   | Cart      | Can remove product             | Rubik       |
+| Shopper   | Cart      | Can apply coupon               | Rubik       |
+| Shopper   | Cart      | Can adjust shipping address    | Rubik       |
+| Shopper   | Cart      | Can use express checkout       | Rubik       |
+| Shopper   | Cart      | Can proceed to checkout        | Rubik       |
 
 ## Merchant in Cart 🛒
 
@@ -56,6 +58,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | User Type | Flow Area | Flow Name                                         | Stakeholder |
 | --------- | --------- | ------------------------------------------------- | ----------- |
 | Shopper   | Checkout  | Can view checkout block                           | Rubik       |
+| Shopper   | Checkout  | Can view translated checkout block                | Rubik       |
 | Shopper   | Checkout  | Can see warnings when form is incomplete          | Rubik       |
 | Shopper   | Checkout  | Can apply coupon                                  | Rubik       |
 | Shopper   | Checkout  | Can adjust shipping address                       | Rubik       |
