@@ -80,6 +80,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 
 | User Type | Flow Area | Flow Name                                 | Stakeholder |
 | --------- | --------- | ----------------------------------------- | ----------- |
+| Merchant  | Checkout  | Can add inner blocks                      | Rubik       |
 | Merchant  | Checkout  | Can adjust translations                   | Rubik       |
 | Merchant  | Checkout  | Can adjust address field options          | Rubik       |
 | Merchant  | Checkout  | Can adjust shipping options               | Rubik       |
@@ -88,4 +89,3 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Merchant  | Checkout  | Can show a "Return to Cart" link          | Rubik       |
 | Merchant  | Checkout  | Can allow guest checkout                  | Rubik       |
 | Merchant  | Checkout  | Can allow account creation                | Rubik       |
-| Merchant  | Checkout  | Can add inner blocks                      | Rubik       |
