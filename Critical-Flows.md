@@ -1,4 +1,3 @@
-
 We have identified what we consider to be our most critical user flows within WooCommerce Blocks. These flows will help us focus and prioritize our testing efforts. They will also help us consider the impact of changes and priority of issues.
 
 These flows will continually evolve as the platform evolves with flows updated, added or re-prioritised.
@@ -71,7 +70,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Shopper   | Checkout  | Can create an account                             | Rubik       |
 | Shopper   | Checkout  | Can login to existing account                     | Rubik       |
 | Shopper   | Checkout  | Can choose shipping option                        | Rubik       |
-| Shopper   | Checkout  | Can choose shipping option                        | Rubik       |
+| Shopper   | Checkout  | Can choose payment option                         | Rubik       |
 | Shopper   | Checkout  | Can add an order note                             | Rubik       |
 | Shopper   | Checkout  | Can place an order as guest                       | Rubik       |
 | Shopper   | Checkout  | Can place an order as logged in user              | Rubik       |
