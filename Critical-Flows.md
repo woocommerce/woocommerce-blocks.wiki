@@ -1,3 +1,4 @@
+
 We have identified what we consider to be our most critical user flows within WooCommerce Blocks. These flows will help us focus and prioritize our testing efforts. They will also help us consider the impact of changes and priority of issues.
 
 These flows will continually evolve as the platform evolves with flows updated, added or re-prioritised.
@@ -34,16 +35,19 @@ These flows will continually evolve as the platform evolves with flows updated, 
 
 ## Shopper in Cart 🛒
 
-| User Type | Flow Area | Flow Name                      | Stakeholder |
-| --------- | --------- | ------------------------------ | ----------- |
-| Shopper   | Cart      | Can view cart block            | Rubik       |
-| Shopper   | Cart      | Can view translated cart block | Rubik       |
-| Shopper   | Cart      | Can update product quantity    | Rubik       |
-| Shopper   | Cart      | Can remove product             | Rubik       |
-| Shopper   | Cart      | Can apply coupon               | Rubik       |
-| Shopper   | Cart      | Can adjust shipping address    | Rubik       |
-| Shopper   | Cart      | Can use express checkout       | Rubik       |
-| Shopper   | Cart      | Can proceed to checkout        | Rubik       |
+| User Type | Flow Area | Flow Name                                            | Stakeholder |
+| --------- | --------- | ---------------------------------------------------- | ----------- |
+| Shopper   | Cart      | Can view cart block                                  | Rubik       |
+| Shopper   | Cart      | Can view translated cart block                       | Rubik       |
+| Shopper   | Cart      | Can update product quantity (and see updated prices) | Rubik       |
+| Shopper   | Cart      | Can remove product (and see updated prices)          | Rubik       |
+| Shopper   | Cart      | Can apply single-use coupon once                     | Rubik       |
+| Shopper   | Cart      | Can apply multi-use coupon multiple times            | Rubik       |
+| Shopper   | Cart      | Can apply price-limited coupon correctly             | Rubik       |
+| Shopper   | Cart      | Can apply email-specific coupon                      | Rubik       |
+| Shopper   | Cart      | Can adjust shipping address                          | Rubik       |
+| Shopper   | Cart      | Can use express checkout                             | Rubik       |
+| Shopper   | Cart      | Can proceed to checkout                              | Rubik       |
 
 ## Merchant in Cart 🛒
 
@@ -77,6 +81,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 
 | User Type | Flow Area | Flow Name                                 | Stakeholder |
 | --------- | --------- | ----------------------------------------- | ----------- |
+| Merchant  | Checkout  | Can adjust translations                   | Rubik       |
 | Merchant  | Checkout  | Can adjust address field options          | Rubik       |
 | Merchant  | Checkout  | Can adjust shipping options               | Rubik       |
 | Merchant  | Checkout  | Can adjust payment options                | Rubik       |
