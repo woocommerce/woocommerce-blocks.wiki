@@ -34,58 +34,47 @@ These flows will continually evolve as the platform evolves with flows updated, 
 
 ## Shopper in Cart 🛒
 
-| User Type | Flow Area | Flow Name                                            | Stakeholder |
-| --------- | --------- | ---------------------------------------------------- | ----------- |
-| Shopper   | Cart      | Can view cart block                                  | Rubik       |
-| Shopper   | Cart      | Can view translated cart block                       | Rubik       |
-| Shopper   | Cart      | Can update product quantity (and see updated prices) | Rubik       |
-| Shopper   | Cart      | Can remove product (and see updated prices)          | Rubik       |
-| Shopper   | Cart      | Can apply single-use coupon once                     | Rubik       |
-| Shopper   | Cart      | Can apply multi-use coupon multiple times            | Rubik       |
-| Shopper   | Cart      | Can apply price-limited coupon correctly             | Rubik       |
-| Shopper   | Cart      | Can apply email-specific coupon                      | Rubik       |
-| Shopper   | Cart      | Can adjust shipping address                          | Rubik       |
-| Shopper   | Cart      | Can use express checkout                             | Rubik       |
-| Shopper   | Cart      | Can proceed to checkout                              | Rubik       |
+| User Type | Flow Area | Flow Name                                            | Stakeholder | File (tests/e2e/specs/shopper)   |
+| --------- | --------- | ---------------------------------------------------- | ----------- | -------------------------------- |
+| Shopper   | Cart      | Can view cart block                                  | Rubik       | cart.test.js                     |
+| Shopper   | Cart      | Can view translated cart block                       | Rubik       | cart-translations.test.js        |
+| Shopper   | Cart      | Can see correct tax                                  | Rubik       | cart-tax.test.js                 |
+| Shopper   | Cart      | Can update product quantity (and see updated prices) | Rubik       | cart-products.test.js            |
+| Shopper   | Cart      | Can remove product (and see updated prices)          | Rubik       | cart-products.test.js            |
+| Shopper   | Cart      | Can use express checkout                             | Rubik       | cart-payments.test.js            |
+| Shopper   | Cart      | Can proceed to checkout                              | Rubik       | cart-proceed-to-checkout.test.js |
 
 ## Merchant in Cart 🛒
 
-| User Type | Flow Area | Flow Name                               | Stakeholder |
-| --------- | --------- | --------------------------------------- | ----------- |
-| Merchant  | Cart      | Can add inner blocks                    | Rubik       |
-| Merchant  | Cart      | Can edit "Filled Cart" and "Empty Cart" | Rubik       |
-| Merchant  | Cart      | Can enable shipping calculator          | Rubik       |
+| User Type | Flow Area | Flow Name | Stakeholder | File (tests/e2e/specs/merchant) |
+| --------- | --------- | --------- | ----------- | ------------------------------- |
+| n/a       | n/a       | n/a       | n/a         | n/a                             |
 
 ## Shopper in Checkout 💳
 
-| User Type | Flow Area | Flow Name                                         | Stakeholder |
-| --------- | --------- | ------------------------------------------------- | ----------- |
-| Shopper   | Checkout  | Can view checkout block                           | Rubik       |
-| Shopper   | Checkout  | Can view translated checkout block                | Rubik       |
-| Shopper   | Checkout  | Can see warnings when form is incomplete          | Rubik       |
-| Shopper   | Checkout  | Can apply coupon                                  | Rubik       |
-| Shopper   | Checkout  | Can adjust shipping address                       | Rubik       |
-| Shopper   | Checkout  | Can have different shipping and billing addresses | Rubik       |
-| Shopper   | Checkout  | Can use express checkout                          | Rubik       |
-| Shopper   | Checkout  | Can create an account                             | Rubik       |
-| Shopper   | Checkout  | Can login to existing account                     | Rubik       |
-| Shopper   | Checkout  | Can choose shipping option                        | Rubik       |
-| Shopper   | Checkout  | Can choose payment option                         | Rubik       |
-| Shopper   | Checkout  | Can add an order note                             | Rubik       |
-| Shopper   | Checkout  | Can place an order as guest                       | Rubik       |
-| Shopper   | Checkout  | Can place an order as logged in user              | Rubik       |
-| Shopper   | Checkout  | Can see order confirmation page                   | Rubik       |
+| User Type | Flow Area | Flow Name                                         | Stakeholder | File (tests/e2e/specs/shopper)       |
+| --------- | --------- | ------------------------------------------------- | ----------- | ------------------------------------ |
+| Shopper   | Checkout  | Can view checkout block                           | Rubik       | checkout.test.js                     |
+| Shopper   | Checkout  | Can view translated checkout block                | Rubik       | checkout-translations.test.js        |
+| Shopper   | Checkout  | Can see warnings when form is incomplete          | Rubik       | checkout-warnings.test.js            |
+| Shopper   | Checkout  | Can see correct tax in Cart block                 | Rubik       | checkout-tax.test.js                 |
+| Shopper   | Checkout  | Can apply single-use coupon once                  | Rubik       | checkout-coupons.test.js             |
+| Shopper   | Checkout  | Can adjust shipping address using the calculator  | Rubik       | checkout-shipping-calculator.test.js |
+| Shopper   | Checkout  | Can have different shipping and billing addresses | Rubik       | checkout-different-addresses.test.js |
+| Shopper   | Checkout  | Can use express checkout                          | Rubik       | checkout-payments.test.js            |
+| Shopper   | Checkout  | Can create an account                             | Rubik       | checkout-account.test.js             |
+| Shopper   | Checkout  | Can login to existing account                     | Rubik       | checkout-account.test.js             |
+| Shopper   | Checkout  | Can choose shipping option                        | Rubik       | checkout-shipping.test.js            |
+| Shopper   | Checkout  | Can choose payment option                         | Rubik       | checkout-payments.test.js            |
+| Shopper   | Checkout  | Can place an order as guest                       | Rubik       | checkout-order.test.js               |
+| Shopper   | Checkout  | Can place an order as logged in user              | Rubik       | checkout-order.test.js               |
+| Shopper   | Checkout  | Can see order confirmation page                   | Rubik       | checkout-confirmation.test.js        |
 
 ## Merchant in Checkout 💳
 
-| User Type | Flow Area | Flow Name                                 | Stakeholder |
-| --------- | --------- | ----------------------------------------- | ----------- |
-| Merchant  | Checkout  | Can add inner blocks                      | Rubik       |
-| Merchant  | Checkout  | Can adjust translations                   | Rubik       |
-| Merchant  | Checkout  | Can adjust address field options          | Rubik       |
-| Merchant  | Checkout  | Can adjust shipping options               | Rubik       |
-| Merchant  | Checkout  | Can adjust payment options                | Rubik       |
-| Merchant  | Checkout  | Can adjust T&S and Privacy Policy options | Rubik       |
-| Merchant  | Checkout  | Can show a "Return to Cart" link          | Rubik       |
-| Merchant  | Checkout  | Can allow guest checkout                  | Rubik       |
-| Merchant  | Checkout  | Can allow account creation                | Rubik       |
+| User Type | Flow Area | Flow Name                                 | Stakeholder | File (tests/e2e/specs/merchant)   |
+| --------- | --------- | ----------------------------------------- | ----------- | --------------------------------- |
+| Merchant  | Checkout  | Can adjust shipping options               | Rubik       | checkout-shipping-options.test.js |
+| Merchant  | Checkout  | Can adjust payment options                | Rubik       | checkout-payment-options.test.js  |
+| Merchant  | Checkout  | Can adjust T&S and Privacy Policy options | Rubik       | checkout-terms.test.js            |
+| Merchant  | Checkout  | Can allow guest checkout                  | Rubik       | checkout-account.test.js          |
