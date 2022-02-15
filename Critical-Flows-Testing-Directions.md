@@ -1,5 +1,3 @@
-# Critical Flows Testing Directions
-
 ## Prerequisites
 
 * WordPress 5.9+ version
