@@ -30,7 +30,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 
 | User Type | Flow Area | Flow Name                   | Stakeholder |
 | --------- | --------- | --------------------------- | ----------- |
-| Merchant  | Mini Cart | Can make button transparent | Kirigami    |
+| Merchant  | Mini Cart | Can change button background color | Kirigami    |
 
 ## Shopper in Cart 🛒
 
