@@ -25,6 +25,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Shopper   | Mini Cart | Can view mini cart block                     | Kirigami    |
 | Shopper   | Mini Cart | Can update product quantity                  | Kirigami    |
 | Shopper   | Mini Cart | Can remove product                           | Kirigami    |
+| Shopper   | Mini Cart | Can see the correct tax                      | Kirigami    |
 
 ## Merchant in Mini Cart 🧺
 
