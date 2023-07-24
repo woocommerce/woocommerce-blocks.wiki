@@ -29,9 +29,9 @@ These flows will continually evolve as the platform evolves with flows updated, 
 
 ## Merchant in Mini Cart 🧺
 
-| User Type | Flow Area | Flow Name                   | Stakeholder |
-| --------- | --------- | --------------------------- | ----------- |
-| Merchant  | Mini Cart | Can change button background color | Kirigami    |
+| User Type | Flow Area | Flow Name                                             | Stakeholder |
+| --------- | --------- | ----------------------------------------------------- | ----------- |
+| Merchant  | Mini Cart | Can change button price, icon and product count color | Kirigami    |
 
 ## Shopper in Cart 🛒
 
